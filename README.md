@@ -152,7 +152,9 @@ export default function App() {
 
 ### Browser Extension
 
-Install the extension by following the guide [here](https://github.com/aidenybai/react-scan/blob/main/BROWSER_EXTENSION_GUIDE.md).
+Install React Scan for Chrome from the [Chrome Web Store](https://chromewebstore.google.com/detail/react-scan/anmmhkomejbdklkhoiloeaehppaffmdf).
+
+For Firefox and Brave, build the extension locally and load it unpacked — see [`packages/extension`](https://github.com/aidenybai/react-scan/tree/main/packages/extension).
 
 ## API Reference
 
